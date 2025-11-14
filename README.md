@@ -70,7 +70,7 @@ The Client ID and Client Secret are already <a href="./Umbraco-OpenIdConnect-Exa
 
 - **[SSOJet Official Website](https://ssojet.com)** - Learn more about SSOJet's features and pricing
 - **[SSOJet Documentation](https://docs.ssojet.com)** - Complete integration guides and API reference
-- **[SSOJet OIDC Setup Guide](https://docs.ssojet.com/guides/oidc-integration)** - Step-by-step OIDC configuration
+- **[SSOJet OIDC Setup Guide](https://docs.ssojet.com/en/how-to-guides/sso/oidc-sso-connection/)** - Step-by-step OIDC configuration
 - **[SSOJet Dashboard](https://portal.ssojet.com)** - Manage your applications and users
 - **[OpenID Connect Specification](https://openid.net/connect/)** - Learn about the OIDC protocol
 
